@@ -10,66 +10,60 @@ We look forward to your contributions! Here are some examples how you can contri
 Please do not send pull requests that expand the scope of this project (see below).
 
 
-## Any contributions you make will be under the BSD-3-Clause License
+## We have a Code of Conduct
 
-When you submit code changes, your submissions are understood to be under the same [BSD-3-Clause License](https://github.com/sebastianbergmann/object-graph/blob/main/LICENSE) that covers the project. By contributing to this project, you agree that your contributions will be licensed under its BSD-3-Clause License.
+Please note that this project is released with a [Code of Conduct](CODE_OF_CONDUCT.md). By participating in this project you agree to abide by its terms.
+
+We reserve the right to remove, edit, or reject comments, commits, code, issues, and other contributions that are not aligned with this Code of Conduct.
 
 
-## Write bug reports with detail, background, and sample code
+## The Contributor Pledge
 
-[This is an example](https://github.com/sebastianbergmann/phpunit/issues/4376) of a bug report I wrote, and I think it's not too bad.
+The [Contributor Pledge](https://contributorpledge.com/) is a public commitment to respect maintainers' time and attention when contributing to Open Source. Sebastian Bergmann is a signatory of the pledge.
+
+We encourage you to read the pledge and to consider signing it before you contribute to this project.
+
+
+## Use of LLM-based coding assistants
+
+This project does not ban the use of LLM-based coding assistants. What it does require is that a human is accountable for every contribution: you have understood and verified what you submit, you open issues and pull requests yourself and speak for yourself in them, and you disclose how an LLM-based coding assistant was used.
+
+[PHPUnit's rules for the use of LLM-based coding assistants](https://github.com/sebastianbergmann/phpunit/blob/main/.github/CONTRIBUTING.md#use-of-llm-based-coding-assistants) apply to this project as well. Issues and pull requests that break these rules will be closed without review.
+
+
+## Any contributions you make will be under the BSD-3-Clause licence
+
+When you submit code changes, your submissions are understood to be under the same [BSD-3-Clause licence](https://github.com/sebastianbergmann/object-graph/blob/main/LICENSE) that covers the project. By contributing to this project, you agree that your contributions will be licensed under its BSD-3-Clause licence.
+
+Only submit a pull request with your own original code. Do not submit a pull request containing code which you have largely copied from another project, unless you wrote the respective code yourself. Copyright infringements will not be tolerated and are handled under this project's [Code of Conduct](CODE_OF_CONDUCT.md).
+
+
+## Bug reports
 
 In your bug report, please provide the following:
 
 * A quick summary and/or background
-* Steps to reproduce
-    * Be specific!
-    * Give sample code if you can.
+* Steps to reproduce, with sample code if you can
 * What you expected would happen
 * What actually happens
-* Notes (possibly including why you think this might be happening, or stuff you tried that didn't work)
 
-Please post code and output as text ([using proper markup](https://guides.github.com/features/mastering-markdown/)). Do not post screenshots of code or output.
+Please post code and output as text ([using proper markup](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)). Do not post screenshots of code or output.
 
 
-## Workflow for Pull Requests
+## Pull requests
 
 1. Fork the repository.
-2. Create your branch from the oldest branch that is affected by the bug you plan to fix.
+2. Create your branch from `main`.
 3. Implement your change and add tests for it.
-4. Ensure the test suite passes.
-5. Ensure the code complies with our coding guidelines (see below).
-6. Send that pull request!
+4. Send the pull request.
 
-Please make sure you have [set up your username and email address](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup) for use with Git. Strings such as `silly nick name <root@localhost>` look really stupid in the commit history of a project.
+We will not accept a pull request when its changes violate this project's coding guidelines, do not pass static analysis, or break the test suite. All three are checked automatically for every pull request.
 
-We encourage you to [sign your Git commits with your GPG key](https://docs.github.com/en/github/authenticating-to-github/signing-commits).
+Please make sure you have [set up your username and email address](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup) for use with Git. The commit history of a project should show who made a change, not a placeholder such as `root <root@localhost>`.
 
 
-## Development
+## Low maintenance project
 
-This project uses [PHPUnit](https://phpunit.de/) for testing:
+This is a low maintenance project. The scope of features and support are purposefully kept narrow for my purposes to ensure long term maintenance is viable. I am not looking to grow this into a bigger project at all.
 
-```shell
-./vendor/bin/phpunit
-```
-
-This project uses [PHPStan](https://phpstan.org/) for static analysis:
-
-```shell
-./tools/phpstan
-```
-
-This project uses [PHP-CS-Fixer](https://cs.symfony.com/) to enforce coding guidelines:
-
-```shell
-./tools/php-cs-fixer fix
-```
-
-The commands shown above require an autoloader script at `vendor/autoload.php`. This can be generated like so:
-
-```shell
-./tools/composer dump-autoload
-```
-
-Please understand that we will not accept a pull request when its changes violate this project's coding guidelines or break the test suite.
+Issues and PRs raised for bugs are perfectly fine assuming they do not significantly increase the scope of the project. Please do not open PRs for new features that expand the scope.
