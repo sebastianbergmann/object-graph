@@ -60,10 +60,16 @@ EOT;
                 );
             }
 
+            $penWidth = 1;
+
+            if ($node->id() === 1) {
+                $penWidth = 2;
+            }
+
             $buffer .= sprintf(
                 '    "object%d" [style="filled,bold", penwidth="%d", fillcolor="white", fontname="Courier New", shape="Mrecord", label=<<table border="0" cellborder="0" cellpadding="3" bgcolor="white"><tr><td bgcolor="black" align="left"><font color="white">#%d</font></td><td bgcolor="black" align="right"><font color="white">%s</font></td></tr>%s</table>>];' . PHP_EOL,
                 $node->id(),
-                $node->id() === 1 ? 2 : 1,
+                $penWidth,
                 $node->id(),
                 str_replace('\\', '\\\\', $node->className()),
                 $properties,
